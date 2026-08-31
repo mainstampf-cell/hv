@@ -1,0 +1,9 @@
+﻿cl : befehlszeile  warning D9025: "/sdl" wird durch "/GS-" überschrieben
+  Source.cpp
+  Code wird generiert.
+  Previous IPDB not found, fall back to full compilation.
+  All 21 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Codegenerierung ist abgeschlossen.
+  SilentClient.vcxproj -> C:\Users\pitsc\Desktop\HVNC\x64\Release\SilentClient.exe
+  Der Befehl "pwsh.exe" ist entweder falsch geschrieben oder
+  konnte nicht gefunden werden.
